@@ -1,2 +1,3 @@
-    Checking guessing_game v0.1.0 (C:\Users\dell\OneDrive\Desktop\MyL\rust\guessing_game)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.26s
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.20s
